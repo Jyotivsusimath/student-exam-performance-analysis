@@ -1,0 +1,1001 @@
+gender,study_hours,attendance,sleep_hours,parent_education,exam_score
+Female,23.6,87.6,5.9,High School,86.3
+Male,15.5,83.1,7.3,Master or above,88.0
+Male,18.5,85.3,7.0,Master or above,92.5
+Female,14.7,89.8,6.9,Master or above,86.6
+Female,14.0,73.9,6.9,Bachelor,86.7
+Male,10.3,90.8,7.1,Master or above,79.0
+Female,17.6,68.3,8.0,High School,87.4
+Male,9.9,85.3,8.7,Bachelor,83.4
+Female,19.0,83.8,7.0,High School,85.3
+Female,21.5,75.8,8.0,High School,85.7
+Male,17.2,81.8,6.2,Bachelor,99.2
+Male,13.3,75.8,7.9,High School,73.5
+Male,17.7,71.3,6.1,High School,81.2
+Male,13.1,78.5,8.3,Master or above,79.5
+Male,20.6,71.0,9.7,High School,96.1
+Male,4.0,85.2,6.9,Bachelor,77.4
+Male,13.0,70.5,4.4,High School,67.5
+Female,3.1,89.1,6.3,Bachelor,74.2
+Male,6.0,70.2,8.5,Bachelor,73.7
+Female,23.2,76.3,7.7,Bachelor,89.0
+Male,20.4,75.8,7.3,Bachelor,92.9
+Female,10.7,95.3,8.2,Master or above,87.9
+Female,6.0,85.3,7.6,Master or above,78.6
+Male,0.0,79.9,8.5,High School,64.7
+Male,11.7,87.0,8.1,Bachelor,85.2
+Male,29.5,60.9,8.8,Bachelor,97.1
+Female,17.6,81.6,7.4,High School,84.2
+Male,11.6,100.0,8.1,Master or above,83.9
+Male,17.8,83.3,6.6,High School,93.5
+Female,5.6,82.7,6.3,Master or above,68.0
+Female,13.2,87.5,9.0,High School,84.0
+Female,15.6,91.0,7.3,High School,81.9
+Female,14.5,62.0,8.0,Master or above,92.0
+Male,19.7,65.2,7.1,Master or above,81.2
+Male,17.1,84.1,6.3,Master or above,82.9
+Female,19.0,74.9,7.0,Master or above,82.3
+Male,10.9,95.1,8.7,Bachelor,85.7
+Male,20.4,78.8,7.7,High School,78.5
+Female,24.8,62.7,4.9,High School,80.4
+Male,9.2,69.3,6.7,Bachelor,60.6
+Female,9.7,54.5,9.1,High School,70.7
+Male,23.0,79.7,6.7,Master or above,90.3
+Male,13.9,80.1,4.8,High School,66.6
+Female,23.4,77.8,9.3,High School,96.7
+Female,12.3,92.8,7.8,High School,73.6
+Male,23.7,94.0,6.9,High School,97.7
+Female,15.8,80.3,6.6,High School,76.1
+Male,16.5,60.7,8.3,Bachelor,90.9
+Male,24.4,88.2,6.3,High School,95.8
+Male,12.8,87.6,8.4,Bachelor,77.9
+Male,9.4,85.1,7.7,Master or above,75.7
+Female,12.3,91.8,7.3,Bachelor,87.1
+Female,17.7,70.4,7.2,Bachelor,82.3
+Female,5.6,100.0,6.8,High School,73.3
+Female,18.8,72.4,8.3,High School,91.4
+Female,11.8,89.5,6.0,High School,72.9
+Male,21.9,65.1,5.1,Master or above,86.6
+Female,0.6,72.7,7.7,Bachelor,72.1
+Male,10.3,97.2,7.8,High School,85.2
+Male,4.9,79.4,7.6,Bachelor,71.7
+Male,10.0,90.4,7.5,Master or above,81.1
+Male,16.5,84.4,6.6,Bachelor,74.7
+Female,13.9,81.0,7.9,Bachelor,77.1
+Male,13.5,95.6,6.9,Master or above,89.0
+Female,14.0,79.6,6.4,Bachelor,80.1
+Female,16.2,64.2,6.6,Bachelor,80.2
+Male,8.9,74.0,9.4,High School,79.5
+Female,19.2,87.5,4.9,High School,76.2
+Female,19.0,86.0,7.6,Master or above,90.4
+Female,17.3,66.3,5.0,Bachelor,80.2
+Male,18.3,74.8,6.9,Bachelor,81.0
+Female,16.8,76.2,6.5,Bachelor,91.9
+Female,27.2,78.3,4.5,High School,94.7
+Female,14.5,68.2,7.5,Master or above,84.0
+Male,13.2,75.7,6.5,High School,87.0
+Female,10.5,74.7,4.5,Master or above,66.0
+Female,8.8,89.7,8.0,Bachelor,80.1
+Female,7.5,90.1,8.7,High School,78.0
+Male,9.7,80.5,8.8,High School,70.3
+Male,14.6,78.1,7.4,Master or above,86.5
+Male,17.0,83.4,7.1,High School,76.6
+Female,15.3,73.8,8.6,High School,84.4
+Female,10.4,70.5,9.0,Bachelor,83.4
+Male,20.4,72.6,8.4,High School,87.2
+Male,19.4,75.7,5.9,High School,71.0
+Male,14.0,70.4,7.2,High School,71.0
+Female,11.1,83.6,7.5,Master or above,85.7
+Female,18.3,89.3,4.8,High School,82.8
+Male,16.1,66.1,7.6,High School,62.5
+Male,6.3,82.3,9.7,High School,80.0
+Female,14.6,79.8,7.8,High School,81.5
+Male,16.6,85.4,8.8,High School,79.7
+Male,9.6,81.9,7.2,High School,80.8
+Female,16.1,67.5,6.9,High School,73.9
+Male,6.3,69.4,7.5,Bachelor,67.4
+Female,23.0,82.3,6.0,Master or above,95.0
+Female,22.5,92.3,5.8,High School,100.0
+Male,13.5,59.9,8.5,High School,84.6
+Male,17.2,85.5,8.6,Master or above,92.5
+Female,0.5,93.9,5.8,Master or above,73.5
+Male,8.1,80.5,8.2,Bachelor,81.8
+Female,13.2,87.5,6.9,High School,72.2
+Male,8.6,75.0,7.4,Bachelor,79.2
+Female,19.3,80.8,7.6,High School,81.4
+Male,27.0,65.8,8.2,High School,93.1
+Male,7.9,58.6,7.1,High School,65.6
+Male,10.0,91.4,8.7,Bachelor,84.9
+Male,16.4,72.2,7.4,High School,80.9
+Female,24.7,77.4,7.7,Bachelor,75.6
+Male,7.7,68.1,6.0,High School,68.6
+Female,16.5,67.9,9.6,High School,84.0
+Male,25.9,80.3,7.6,Bachelor,98.6
+Male,5.1,74.7,7.9,Master or above,73.5
+Female,7.3,85.8,5.1,High School,80.0
+Male,12.5,86.5,6.0,Bachelor,82.2
+Male,11.9,85.2,8.5,High School,82.0
+Female,19.9,84.4,7.3,High School,93.2
+Female,16.4,97.8,4.7,Bachelor,87.7
+Female,4.4,71.3,8.2,High School,62.3
+Female,18.1,81.5,6.3,Bachelor,71.1
+Female,11.5,93.3,8.7,Bachelor,81.1
+Male,22.6,94.6,6.9,High School,96.4
+Male,11.2,67.8,7.2,High School,71.0
+Female,11.2,78.9,8.4,High School,81.9
+Male,18.2,95.6,5.9,Master or above,91.7
+Male,19.6,87.1,5.8,Bachelor,95.8
+Female,17.7,84.0,6.8,High School,81.9
+Male,4.9,79.8,8.0,High School,73.1
+Male,18.2,78.2,5.4,Bachelor,86.7
+Male,8.8,84.9,5.0,High School,80.4
+Male,16.4,79.5,8.0,Bachelor,75.7
+Male,6.5,81.6,6.3,Bachelor,70.2
+Female,17.7,82.8,6.5,Bachelor,91.0
+Male,10.2,75.2,4.8,High School,79.5
+Male,7.3,87.3,6.2,High School,73.6
+Female,19.3,100.0,7.0,High School,88.0
+Male,16.4,64.2,8.1,Bachelor,86.6
+Female,11.3,85.2,6.1,Master or above,86.1
+Female,23.7,74.4,9.0,High School,87.5
+Female,12.4,87.8,6.2,Bachelor,82.9
+Male,15.2,82.5,6.2,Bachelor,89.7
+Female,16.6,89.6,8.8,High School,97.0
+Female,11.3,93.8,7.3,High School,84.3
+Female,17.8,83.9,6.3,High School,83.3
+Male,11.8,93.3,6.8,Bachelor,82.2
+Male,12.5,58.6,8.6,Bachelor,79.7
+Female,23.2,97.9,8.8,Bachelor,97.3
+Female,8.8,85.8,6.0,Master or above,79.3
+Male,0.5,92.8,6.9,Bachelor,63.8
+Female,24.7,69.8,7.1,Master or above,100.0
+Male,30.3,73.7,5.8,Bachelor,89.6
+Female,12.6,83.5,6.9,Master or above,80.5
+Male,3.4,81.8,7.0,Master or above,73.3
+Female,13.1,84.8,8.4,Bachelor,95.6
+Female,13.3,92.8,8.4,Master or above,85.3
+Male,13.9,64.3,6.6,Master or above,75.3
+Female,8.3,91.7,6.7,Bachelor,74.8
+Male,18.5,82.1,7.8,Bachelor,98.5
+Male,18.1,80.0,6.3,Bachelor,68.5
+Male,6.0,67.3,7.7,Master or above,67.0
+Male,19.2,87.0,6.9,Bachelor,100.0
+Male,27.3,57.9,5.8,Master or above,94.8
+Female,16.0,88.5,5.9,Bachelor,77.9
+Female,13.0,67.1,8.7,Master or above,80.8
+Female,14.1,82.5,6.8,High School,79.7
+Male,18.7,80.8,9.0,Bachelor,93.8
+Female,4.6,93.7,6.4,Bachelor,85.1
+Female,16.0,80.2,7.3,Master or above,88.9
+Female,12.7,75.1,9.9,Master or above,79.5
+Female,26.1,76.9,5.7,Bachelor,97.2
+Female,14.0,94.7,4.7,Bachelor,77.9
+Female,25.0,87.4,8.5,High School,88.1
+Male,8.4,78.1,6.0,Master or above,65.2
+Male,18.5,79.6,7.0,High School,74.4
+Male,16.9,66.3,6.3,Bachelor,75.2
+Female,9.8,85.9,7.3,Bachelor,72.1
+Male,16.1,64.4,5.9,Bachelor,80.5
+Female,22.3,89.5,6.8,High School,82.9
+Male,13.1,83.3,7.5,High School,60.6
+Male,4.8,100.0,5.8,Master or above,70.7
+Male,14.9,71.0,6.2,Bachelor,76.6
+Female,9.6,81.0,6.6,High School,70.1
+Female,12.9,100.0,5.3,Bachelor,92.3
+Male,14.5,93.9,6.5,High School,78.5
+Female,4.8,75.0,7.1,Master or above,78.0
+Female,5.3,84.2,6.5,High School,69.5
+Female,17.9,82.0,6.7,High School,83.0
+Female,11.9,84.8,7.0,High School,72.8
+Female,0.0,75.0,6.2,Bachelor,63.7
+Female,19.7,81.1,7.8,Bachelor,85.1
+Male,16.6,66.0,8.7,Bachelor,83.8
+Male,10.7,83.4,6.4,Bachelor,76.8
+Male,7.1,86.5,7.6,High School,68.2
+Female,20.0,79.7,6.7,High School,90.9
+Male,17.1,65.8,7.4,High School,81.9
+Female,29.3,91.9,8.9,Master or above,100.0
+Female,17.5,85.6,7.6,High School,85.9
+Female,17.3,74.7,4.9,Master or above,82.6
+Female,14.0,79.2,7.5,High School,74.2
+Male,19.9,67.0,8.5,High School,84.1
+Female,18.8,71.7,6.7,High School,77.9
+Male,22.5,76.6,8.2,High School,83.2
+Female,11.9,94.3,6.2,Bachelor,72.2
+Male,12.4,75.6,5.2,Bachelor,74.2
+Female,12.1,88.4,7.2,High School,82.6
+Female,19.7,76.6,4.9,Bachelor,80.0
+Male,24.0,84.5,6.7,Bachelor,100.0
+Male,12.2,80.6,8.5,Master or above,88.9
+Female,12.5,90.7,4.7,Master or above,89.3
+Male,16.9,76.7,5.5,Bachelor,86.8
+Female,13.5,66.3,5.8,Master or above,89.2
+Male,20.7,68.2,6.9,Bachelor,81.4
+Male,1.5,76.7,6.6,Bachelor,51.4
+Female,10.0,69.5,8.7,Bachelor,73.7
+Male,10.3,86.1,8.1,High School,81.2
+Female,1.1,77.3,7.6,Bachelor,68.8
+Female,9.2,100.0,7.2,Master or above,85.6
+Female,9.5,64.6,7.5,High School,78.8
+Female,13.8,84.0,6.0,Master or above,85.5
+Male,21.7,70.7,8.0,Master or above,96.3
+Female,13.5,77.1,5.7,High School,70.0
+Female,8.8,83.4,8.0,Bachelor,72.0
+Male,14.7,58.7,8.4,Master or above,90.5
+Female,21.3,84.4,7.3,Master or above,94.1
+Male,9.1,100.0,6.8,High School,74.5
+Female,9.5,77.5,7.5,High School,70.3
+Male,18.4,84.6,3.6,Bachelor,78.9
+Male,13.7,92.2,7.4,High School,78.0
+Male,18.9,80.4,6.9,High School,76.5
+Female,14.9,76.2,6.9,High School,69.8
+Female,19.2,59.2,7.8,High School,79.4
+Male,8.8,88.4,6.9,Bachelor,74.6
+Female,14.9,80.9,5.6,Bachelor,87.7
+Male,13.7,71.9,6.8,Bachelor,81.0
+Female,7.7,83.3,7.1,Bachelor,77.5
+Male,5.6,76.2,7.1,Bachelor,67.4
+Male,19.1,76.7,7.2,High School,83.3
+Female,12.9,88.1,8.2,High School,83.4
+Female,8.9,68.6,5.7,High School,72.8
+Male,14.4,92.5,7.2,High School,82.2
+Female,21.8,68.0,8.5,High School,92.5
+Male,1.3,75.4,4.9,High School,60.7
+Female,6.0,100.0,7.2,High School,80.2
+Male,9.5,93.3,6.3,Bachelor,76.3
+Male,23.8,83.0,6.6,Bachelor,82.0
+Female,16.7,72.6,5.9,Master or above,85.0
+Male,19.6,76.7,6.8,Bachelor,91.3
+Female,8.2,82.7,9.2,Bachelor,81.1
+Male,8.3,82.4,5.5,High School,73.5
+Female,17.7,81.1,5.6,Bachelor,82.1
+Female,15.3,81.7,5.4,High School,73.5
+Female,18.3,79.9,9.1,Bachelor,91.4
+Female,13.9,67.6,6.4,High School,77.3
+Female,16.7,76.8,7.0,Bachelor,80.7
+Male,15.9,91.1,6.5,High School,89.7
+Female,19.7,68.3,5.9,Bachelor,78.3
+Male,19.8,80.1,6.7,Master or above,86.4
+Female,5.3,73.8,9.9,Bachelor,82.1
+Female,1.5,83.1,8.7,Bachelor,75.6
+Male,21.0,78.1,6.0,Bachelor,85.5
+Male,22.1,96.8,7.8,High School,94.9
+Female,8.9,87.1,6.0,Bachelor,77.5
+Female,3.8,68.9,4.9,Bachelor,48.3
+Male,15.6,88.7,8.2,High School,78.9
+Male,20.6,74.3,8.4,High School,85.9
+Male,25.8,76.2,8.3,Master or above,95.3
+Female,18.1,85.1,6.4,Bachelor,88.3
+Female,12.8,77.1,6.8,Bachelor,86.3
+Male,9.6,90.9,7.9,Bachelor,79.2
+Male,15.1,74.3,7.5,Bachelor,76.1
+Female,13.2,75.8,6.5,Bachelor,81.2
+Female,8.9,75.4,5.1,High School,67.3
+Female,27.3,76.3,7.1,Bachelor,94.8
+Male,25.7,93.0,8.3,Bachelor,97.8
+Female,21.8,88.3,5.6,High School,100.0
+Female,9.5,99.1,7.8,Bachelor,69.5
+Female,20.1,100.0,7.4,High School,88.9
+Male,18.8,71.7,7.9,Bachelor,86.4
+Female,17.7,82.7,8.0,Bachelor,83.5
+Female,22.5,70.2,6.2,Bachelor,93.0
+Female,18.8,74.2,5.1,Bachelor,87.8
+Female,19.4,75.7,6.4,Master or above,87.6
+Male,18.8,71.4,8.1,Bachelor,84.9
+Female,17.0,71.5,6.3,Bachelor,81.4
+Female,4.3,80.6,6.2,Bachelor,69.6
+Male,15.5,69.8,4.8,High School,74.2
+Female,11.7,90.4,9.1,High School,79.3
+Male,7.3,72.8,8.0,Bachelor,75.7
+Male,25.1,100.0,7.9,High School,100.0
+Female,25.4,77.5,8.2,High School,84.9
+Male,23.2,82.7,7.7,High School,84.4
+Female,16.5,69.0,6.7,Bachelor,71.0
+Male,23.1,99.1,6.8,High School,98.6
+Female,15.1,93.2,6.5,Master or above,89.2
+Male,16.2,85.0,10.2,Bachelor,90.1
+Male,8.4,68.5,7.7,Bachelor,65.3
+Male,17.4,84.1,6.4,High School,93.5
+Female,15.4,70.8,7.6,Bachelor,78.4
+Female,7.2,96.6,5.8,High School,74.8
+Female,14.7,90.1,8.8,Bachelor,91.8
+Female,14.5,83.0,6.2,High School,73.1
+Male,25.8,57.6,7.6,Master or above,88.9
+Female,20.4,72.2,8.3,High School,86.6
+Male,15.1,88.9,7.5,Bachelor,100.0
+Male,16.5,94.1,7.1,High School,87.1
+Female,15.3,93.1,7.0,Bachelor,96.2
+Female,13.8,66.1,6.9,Bachelor,85.3
+Male,8.5,85.0,6.3,High School,75.3
+Female,14.1,92.2,6.5,High School,75.4
+Female,10.5,65.4,8.8,High School,79.3
+Male,7.5,81.9,6.9,High School,63.1
+Male,18.1,84.7,6.1,Master or above,97.8
+Female,17.3,79.0,6.4,Bachelor,85.6
+Female,4.3,63.5,8.3,High School,49.7
+Female,14.3,78.7,7.8,Master or above,83.1
+Male,21.0,78.7,7.7,High School,91.2
+Male,21.4,80.5,6.7,Bachelor,88.3
+Male,21.2,76.4,7.7,Bachelor,94.3
+Male,15.2,77.6,6.2,Master or above,78.3
+Male,9.9,81.6,6.7,Bachelor,69.5
+Female,8.5,86.4,8.2,Bachelor,78.5
+Female,17.1,79.0,8.0,Master or above,88.7
+Male,17.3,77.9,5.8,High School,78.1
+Male,22.7,82.9,6.0,Master or above,100.0
+Male,21.6,62.8,7.1,Master or above,83.0
+Female,14.2,86.8,9.1,Master or above,89.2
+Female,7.5,82.0,4.7,High School,69.2
+Female,13.1,82.4,7.3,High School,69.6
+Female,16.3,91.6,5.3,Bachelor,76.9
+Male,13.8,62.5,6.2,Bachelor,76.2
+Male,11.5,62.3,6.6,Bachelor,86.0
+Female,16.5,84.7,6.5,Master or above,90.6
+Female,12.0,81.9,6.4,Bachelor,68.9
+Male,11.2,83.7,7.0,High School,58.1
+Female,16.9,77.4,6.4,Bachelor,87.9
+Male,12.6,88.6,5.2,High School,76.2
+Male,16.5,91.3,7.9,High School,92.7
+Female,16.6,86.8,7.9,High School,79.5
+Female,8.2,79.4,8.0,Master or above,81.0
+Male,12.1,60.9,5.2,Bachelor,77.4
+Male,23.6,89.7,7.4,Bachelor,92.8
+Female,8.0,94.2,7.8,High School,74.5
+Male,2.3,88.4,5.8,Bachelor,69.5
+Male,3.8,73.2,7.0,Master or above,74.2
+Male,15.2,88.7,6.9,Master or above,87.2
+Female,15.2,90.6,9.2,Bachelor,93.2
+Male,14.3,97.6,9.3,Master or above,87.4
+Male,22.3,73.2,5.0,Bachelor,78.4
+Female,0.0,79.7,10.0,Bachelor,79.8
+Female,17.4,89.5,5.9,Master or above,84.7
+Male,24.4,82.6,8.2,High School,89.1
+Female,8.2,70.8,8.2,High School,71.3
+Female,12.7,86.1,5.8,High School,77.6
+Female,10.5,87.8,7.6,Bachelor,78.6
+Male,9.6,82.9,6.9,Bachelor,77.5
+Male,13.0,84.2,7.7,Bachelor,82.7
+Female,23.6,79.4,7.3,Bachelor,93.8
+Male,26.0,96.8,8.4,High School,83.7
+Female,13.0,73.0,7.1,Master or above,92.5
+Male,26.4,76.1,6.8,High School,90.4
+Male,15.2,82.1,8.3,Master or above,90.7
+Male,25.5,90.8,7.7,High School,87.0
+Female,14.4,67.0,7.9,Bachelor,77.6
+Male,15.8,68.9,6.2,Bachelor,75.9
+Female,17.2,61.6,5.7,Master or above,89.7
+Male,34.1,82.3,6.3,High School,97.0
+Female,20.1,70.8,6.3,Master or above,91.8
+Female,10.8,78.2,7.9,Bachelor,75.4
+Female,20.8,88.6,8.2,Bachelor,90.3
+Male,12.8,75.6,6.8,Bachelor,77.7
+Female,12.1,84.3,8.7,High School,87.1
+Male,20.5,79.0,8.6,Bachelor,79.0
+Female,15.2,88.7,7.3,High School,75.0
+Female,16.7,86.8,6.0,High School,70.4
+Male,15.1,75.1,8.9,Bachelor,76.9
+Female,17.0,80.3,6.9,Bachelor,80.3
+Male,17.5,92.4,7.2,High School,76.5
+Male,3.4,85.9,6.6,High School,63.7
+Female,19.0,68.0,5.9,High School,67.7
+Female,9.1,88.6,5.2,High School,66.9
+Female,6.3,71.2,7.8,Bachelor,79.6
+Male,14.6,96.1,6.1,High School,84.7
+Male,15.5,92.2,10.7,Master or above,91.2
+Female,10.8,84.9,5.7,High School,68.6
+Female,20.0,83.6,5.5,High School,74.9
+Female,6.9,79.9,7.6,Master or above,70.1
+Female,12.6,88.8,8.8,High School,80.8
+Male,11.5,78.3,7.1,Bachelor,84.1
+Male,14.7,84.4,7.7,Master or above,92.2
+Female,16.7,90.7,4.8,Master or above,90.0
+Male,9.0,76.4,6.2,Bachelor,69.9
+Female,19.3,75.8,5.7,High School,81.9
+Female,15.4,70.1,4.7,Bachelor,75.6
+Male,3.6,71.4,7.1,Master or above,69.3
+Male,3.2,63.7,4.3,Master or above,76.1
+Male,14.9,89.3,5.4,High School,69.2
+Female,13.7,100.0,6.4,High School,81.3
+Female,14.4,96.3,6.0,High School,89.2
+Female,14.8,65.7,7.5,High School,68.2
+Female,16.4,89.2,7.4,Bachelor,83.6
+Male,20.7,96.2,8.1,High School,88.6
+Male,8.3,77.4,7.9,High School,72.0
+Female,8.0,83.0,8.4,High School,65.0
+Male,8.4,61.9,7.0,Bachelor,74.8
+Female,16.7,84.7,7.4,High School,87.6
+Male,22.5,71.4,7.6,Bachelor,93.1
+Female,12.4,84.0,7.2,High School,73.2
+Female,0.0,66.4,6.5,Master or above,64.9
+Male,4.8,87.4,6.6,High School,64.6
+Female,10.0,92.2,6.0,Bachelor,77.1
+Female,11.7,74.2,7.5,High School,88.6
+Female,12.5,70.6,6.9,High School,75.3
+Female,15.2,60.4,6.2,High School,67.0
+Female,13.1,79.3,6.2,High School,77.6
+Female,21.3,76.2,5.5,High School,75.6
+Male,10.9,66.5,8.2,Bachelor,69.4
+Male,9.8,86.5,7.1,Bachelor,72.8
+Female,17.9,77.5,6.0,High School,78.4
+Female,5.8,71.2,8.0,Bachelor,77.8
+Male,17.3,76.5,6.3,Bachelor,87.1
+Male,15.6,92.7,5.3,High School,84.4
+Male,14.1,88.0,8.2,High School,75.9
+Male,24.5,80.7,6.4,High School,86.5
+Male,11.3,88.2,6.5,High School,78.9
+Female,27.4,70.4,7.0,Bachelor,90.5
+Female,13.6,82.3,8.4,Master or above,83.9
+Male,7.3,83.5,7.0,Master or above,80.1
+Male,15.4,77.3,5.6,Master or above,80.6
+Female,8.5,86.4,7.7,Bachelor,79.9
+Male,10.5,74.2,6.4,High School,82.3
+Female,17.4,87.1,9.3,High School,84.9
+Male,18.3,87.5,7.0,High School,92.6
+Male,11.3,52.8,4.3,High School,68.4
+Female,20.9,93.9,7.4,High School,81.8
+Female,21.9,51.5,9.3,Bachelor,78.4
+Female,23.6,75.8,8.9,High School,84.9
+Male,18.2,92.3,9.2,High School,83.0
+Male,23.2,78.8,5.8,Bachelor,89.4
+Female,3.7,67.3,8.1,High School,69.6
+Female,13.1,71.1,6.1,Master or above,86.9
+Male,9.8,92.3,7.3,High School,79.7
+Female,15.7,62.8,5.5,Bachelor,74.5
+Female,11.6,93.3,6.2,High School,65.9
+Female,14.0,81.4,6.2,Bachelor,81.5
+Male,26.3,70.1,8.1,High School,91.6
+Male,14.0,76.2,8.0,High School,80.5
+Female,17.5,71.8,7.3,Bachelor,96.8
+Male,13.6,90.7,5.4,High School,86.2
+Male,15.5,89.3,6.6,High School,87.0
+Female,15.0,64.8,6.1,Master or above,74.1
+Male,17.7,78.0,8.0,High School,80.9
+Male,22.0,73.4,8.4,Bachelor,90.0
+Female,24.9,94.9,8.3,Bachelor,94.5
+Female,16.9,68.5,6.1,High School,80.9
+Male,18.5,98.0,3.7,Bachelor,88.5
+Male,8.1,81.7,4.9,High School,63.2
+Female,14.5,70.4,8.7,Bachelor,88.7
+Male,20.6,75.2,6.5,High School,84.8
+Male,20.2,74.0,6.1,High School,72.5
+Female,16.3,69.3,9.0,High School,79.9
+Male,20.3,82.9,8.5,Master or above,94.7
+Female,17.9,69.7,7.0,Bachelor,89.5
+Male,22.2,60.2,6.6,Master or above,85.3
+Female,16.7,78.2,6.8,Bachelor,89.1
+Female,12.9,64.0,7.3,Bachelor,78.3
+Male,17.0,74.5,8.9,Bachelor,77.4
+Female,0.0,72.9,7.5,Master or above,59.0
+Male,17.3,73.3,7.9,Bachelor,91.9
+Female,0.0,100.0,8.4,High School,77.2
+Male,4.7,82.6,5.6,Bachelor,72.2
+Male,17.7,84.5,7.9,Bachelor,97.4
+Male,17.9,64.2,6.6,High School,85.0
+Female,8.0,75.5,4.0,High School,70.8
+Female,10.7,84.2,4.4,High School,67.0
+Male,23.2,71.8,5.8,Master or above,100.0
+Male,12.1,91.1,7.6,High School,83.7
+Male,28.5,70.0,7.1,Master or above,95.2
+Female,15.0,79.1,7.2,Bachelor,79.1
+Male,17.4,76.1,9.3,Bachelor,87.7
+Female,24.7,83.6,5.5,High School,79.3
+Female,15.8,75.6,7.0,Master or above,89.0
+Male,9.0,79.3,7.4,Bachelor,71.1
+Female,14.3,79.6,6.1,High School,80.0
+Male,14.8,74.7,7.0,High School,75.3
+Female,6.8,86.9,5.1,High School,68.3
+Female,13.5,84.4,8.7,High School,76.4
+Female,10.5,81.1,6.2,Bachelor,76.2
+Male,20.5,77.7,9.4,Master or above,100.0
+Male,15.2,90.0,7.0,Bachelor,94.0
+Male,13.3,79.6,8.2,Bachelor,84.7
+Male,14.4,78.9,6.9,Bachelor,81.8
+Male,16.3,83.0,7.0,Master or above,92.2
+Male,18.7,99.0,6.3,Master or above,99.5
+Male,9.0,68.6,7.1,High School,65.7
+Female,8.8,89.7,7.4,Master or above,80.7
+Female,21.6,63.1,6.1,High School,70.8
+Female,12.5,84.2,6.8,Master or above,89.7
+Female,6.5,97.8,6.3,Master or above,91.4
+Male,17.7,86.9,9.8,Bachelor,89.7
+Female,17.8,83.7,6.9,High School,71.1
+Female,5.8,76.4,8.9,Bachelor,77.1
+Male,16.4,82.3,6.8,High School,76.4
+Male,19.4,79.5,7.3,Bachelor,84.2
+Male,17.2,74.1,5.4,High School,82.3
+Female,18.8,79.1,6.5,Bachelor,87.7
+Female,6.6,84.0,7.3,Master or above,74.3
+Male,17.0,74.3,8.9,High School,78.4
+Female,13.2,73.9,7.3,High School,77.7
+Female,12.1,68.4,8.7,Bachelor,76.0
+Female,20.2,85.9,7.8,Bachelor,84.7
+Male,23.9,87.5,9.0,High School,91.2
+Male,25.8,84.3,6.9,High School,94.8
+Male,22.9,91.7,9.9,Bachelor,95.0
+Male,14.3,82.9,6.4,Bachelor,73.6
+Male,17.1,85.9,6.1,Bachelor,91.4
+Female,19.6,85.0,5.5,High School,67.6
+Male,15.7,81.1,9.8,Bachelor,82.9
+Female,15.8,76.7,8.0,High School,77.8
+Female,19.9,100.0,6.6,High School,90.7
+Male,14.6,77.5,8.5,Bachelor,86.8
+Female,10.6,75.3,7.8,High School,81.9
+Female,12.5,86.3,9.4,Bachelor,79.1
+Female,18.8,84.5,5.1,Master or above,91.0
+Male,15.0,68.0,6.7,Bachelor,80.7
+Female,17.0,93.2,6.4,Bachelor,77.3
+Female,19.0,81.1,4.6,High School,92.5
+Male,12.8,70.9,8.3,High School,68.2
+Female,19.5,93.9,6.7,High School,90.5
+Male,17.3,88.3,7.9,Bachelor,91.3
+Male,7.6,69.4,9.8,Master or above,77.4
+Male,23.7,99.8,6.6,High School,91.0
+Female,12.0,88.6,6.5,High School,83.1
+Female,5.1,81.9,7.1,High School,60.4
+Female,8.7,97.9,8.2,Bachelor,81.7
+Male,8.9,83.6,6.3,Bachelor,72.8
+Female,15.3,81.7,6.2,Bachelor,78.5
+Female,13.4,75.4,8.3,Master or above,86.2
+Female,13.0,87.8,7.5,High School,87.0
+Male,18.7,86.8,4.5,Bachelor,83.0
+Female,17.0,82.1,5.5,Bachelor,88.2
+Male,16.9,74.1,8.8,High School,82.4
+Female,17.5,83.3,7.5,Master or above,84.0
+Female,18.7,81.3,6.1,High School,81.5
+Female,2.4,68.7,6.8,Bachelor,64.2
+Male,12.8,67.3,7.0,Bachelor,73.2
+Female,1.9,87.7,7.9,Master or above,76.4
+Female,15.2,56.0,5.4,Bachelor,76.2
+Male,15.0,84.1,6.0,High School,70.0
+Male,21.3,77.2,7.3,Master or above,81.8
+Male,22.1,95.1,6.9,Bachelor,97.0
+Male,16.2,77.1,7.7,Bachelor,79.8
+Female,12.0,88.6,5.5,Bachelor,81.4
+Male,17.9,78.0,7.4,High School,88.0
+Female,11.8,83.1,8.3,Bachelor,74.1
+Male,15.0,89.4,7.6,Master or above,79.8
+Male,20.9,77.4,7.2,High School,96.2
+Male,11.7,92.0,6.9,Bachelor,84.3
+Male,19.8,72.1,6.0,Master or above,84.3
+Male,19.1,84.9,6.9,Bachelor,83.0
+Male,9.3,91.2,8.5,Master or above,80.0
+Male,20.8,88.6,6.9,High School,81.2
+Female,19.2,100.0,5.9,Master or above,98.3
+Female,15.6,74.4,6.4,High School,73.7
+Female,10.4,68.2,7.2,Bachelor,81.9
+Male,9.8,72.1,6.6,Bachelor,72.3
+Female,11.8,88.6,7.6,Bachelor,76.3
+Female,18.3,87.0,7.6,Master or above,88.7
+Female,9.3,83.0,8.1,Bachelor,63.2
+Male,17.6,70.8,8.7,Bachelor,84.3
+Male,7.5,89.7,8.2,Bachelor,77.7
+Male,13.8,69.8,5.9,Bachelor,82.4
+Female,15.7,93.6,5.9,Bachelor,74.2
+Female,29.7,100.0,6.9,High School,100.0
+Female,6.7,85.7,6.5,Bachelor,79.5
+Female,23.8,87.8,5.6,Master or above,100.0
+Female,15.9,77.1,6.5,Bachelor,82.2
+Male,17.5,63.9,6.4,Bachelor,86.9
+Male,15.7,76.0,6.2,High School,69.7
+Male,17.7,71.1,6.6,Bachelor,87.4
+Female,14.1,67.5,8.4,High School,72.8
+Female,23.7,99.2,7.2,High School,84.8
+Male,12.3,84.7,10.0,Bachelor,76.0
+Female,21.8,85.8,7.2,High School,89.3
+Female,11.1,78.9,6.7,High School,70.0
+Female,14.6,80.3,7.0,Bachelor,84.9
+Male,8.6,91.6,7.3,Bachelor,68.5
+Male,17.7,81.7,7.5,Bachelor,74.4
+Female,23.7,87.3,9.5,High School,100.0
+Male,14.5,80.0,6.0,Bachelor,86.4
+Male,13.8,78.6,8.0,Bachelor,76.5
+Male,8.3,67.9,7.2,Bachelor,72.9
+Male,13.6,62.2,5.1,Bachelor,80.3
+Female,5.4,79.4,7.9,High School,73.2
+Male,9.5,82.6,8.5,Master or above,82.0
+Female,16.4,69.1,6.0,High School,83.9
+Male,22.9,81.7,7.0,Bachelor,87.7
+Male,31.9,82.5,4.9,High School,96.3
+Male,11.5,60.4,5.5,Bachelor,71.9
+Male,23.6,72.8,8.3,High School,87.5
+Male,16.5,86.1,6.4,Master or above,84.9
+Male,14.1,85.9,5.7,High School,79.0
+Male,17.6,70.5,7.3,Bachelor,84.1
+Male,15.4,83.6,6.4,High School,74.1
+Female,15.7,92.2,6.4,High School,87.7
+Male,12.6,89.8,7.9,Bachelor,78.3
+Male,6.6,81.0,5.6,Bachelor,70.6
+Female,5.7,77.3,5.9,Bachelor,68.7
+Male,18.9,75.7,7.2,Master or above,90.7
+Male,13.3,86.7,8.2,Bachelor,71.6
+Male,11.4,84.0,8.5,Master or above,88.9
+Male,15.1,88.3,6.2,High School,76.9
+Female,19.8,83.3,8.1,Bachelor,97.9
+Male,16.1,90.2,6.1,Bachelor,82.5
+Female,11.1,82.9,9.2,Bachelor,80.6
+Male,22.4,89.8,5.6,Master or above,100.0
+Male,24.5,90.7,8.6,Bachelor,96.0
+Female,18.0,74.0,6.2,Master or above,93.0
+Female,20.8,63.9,9.4,Bachelor,87.1
+Female,22.5,97.4,7.7,High School,96.1
+Female,21.8,84.6,5.8,Bachelor,90.2
+Female,18.7,64.9,6.4,Bachelor,87.5
+Female,18.6,74.9,7.9,Master or above,84.9
+Female,18.1,89.7,8.3,Master or above,86.4
+Female,8.4,79.2,6.9,High School,68.6
+Male,19.2,76.9,7.1,High School,84.6
+Female,6.9,96.0,7.9,High School,75.1
+Female,10.2,71.5,7.2,Bachelor,80.2
+Female,22.8,74.0,5.4,High School,92.5
+Male,20.0,84.1,6.0,Bachelor,82.2
+Female,23.9,85.9,7.3,Bachelor,90.3
+Male,13.4,87.0,8.5,Master or above,77.9
+Female,8.1,91.1,8.9,High School,88.9
+Female,13.6,84.0,7.9,Bachelor,85.6
+Female,15.6,86.9,7.3,High School,85.7
+Female,15.5,79.4,7.9,Master or above,78.7
+Male,21.8,82.6,6.2,High School,86.9
+Female,12.8,83.1,6.8,High School,81.1
+Female,17.1,84.2,6.0,High School,80.3
+Male,9.1,89.7,5.5,Master or above,85.1
+Male,17.7,87.6,7.4,High School,99.3
+Male,15.0,82.4,7.2,Bachelor,78.2
+Male,10.5,73.9,7.8,Bachelor,71.6
+Male,13.6,82.7,7.7,Bachelor,77.9
+Female,13.9,81.7,7.3,High School,89.3
+Male,13.4,83.9,7.7,High School,86.5
+Female,25.6,100.0,6.9,Bachelor,98.7
+Female,14.4,76.8,7.5,High School,79.5
+Male,13.5,86.2,6.1,Bachelor,76.7
+Male,2.4,92.7,7.4,High School,75.3
+Male,9.6,83.0,7.8,Bachelor,76.7
+Female,13.4,100.0,6.2,High School,80.5
+Male,10.9,78.2,7.1,Bachelor,81.8
+Female,23.3,85.2,6.3,High School,88.3
+Male,14.0,74.0,6.4,Bachelor,78.1
+Male,22.7,78.5,5.7,High School,86.2
+Male,15.4,84.5,8.5,Master or above,92.8
+Male,15.2,90.5,8.3,Bachelor,97.2
+Male,14.5,85.2,7.6,High School,85.2
+Female,15.0,94.6,9.4,High School,90.0
+Female,25.3,81.1,6.8,High School,90.1
+Female,1.1,78.7,10.6,High School,61.6
+Male,3.0,100.0,6.7,High School,75.3
+Female,11.7,85.9,7.3,Master or above,84.3
+Female,15.1,74.8,6.5,Bachelor,72.5
+Male,19.1,75.1,7.4,High School,81.9
+Male,17.8,72.6,8.0,Bachelor,85.2
+Male,12.7,91.4,6.9,High School,77.1
+Male,21.1,78.4,9.1,Master or above,100.0
+Male,21.2,83.3,7.3,High School,91.0
+Female,16.1,81.4,7.3,Bachelor,93.2
+Male,20.8,89.3,5.9,Bachelor,91.6
+Male,16.6,73.5,7.5,High School,81.4
+Male,11.6,71.2,6.8,High School,68.1
+Female,19.2,84.2,6.3,High School,84.7
+Male,15.7,88.0,6.1,Master or above,86.5
+Male,15.0,85.3,10.2,Bachelor,77.6
+Male,23.8,73.9,6.7,Bachelor,87.5
+Female,0.3,88.8,5.3,Bachelor,64.5
+Male,6.5,74.6,6.2,Master or above,75.6
+Male,7.9,76.8,6.9,Bachelor,77.0
+Male,12.8,72.6,7.7,Bachelor,76.3
+Female,13.5,95.0,7.7,Bachelor,89.0
+Male,6.0,88.3,7.8,High School,72.3
+Male,9.1,88.0,6.2,Master or above,62.1
+Female,9.8,94.5,7.4,High School,75.6
+Male,29.7,100.0,5.9,High School,100.0
+Female,25.8,64.9,6.3,Master or above,82.0
+Male,12.5,74.6,5.9,High School,74.9
+Female,12.8,75.8,5.6,High School,83.9
+Male,8.1,73.5,8.3,High School,67.7
+Male,3.6,71.2,7.8,Bachelor,69.5
+Male,14.3,79.0,8.2,Master or above,77.7
+Male,9.0,69.8,7.0,High School,80.6
+Male,14.5,85.4,7.9,High School,81.7
+Female,5.4,82.5,4.9,Bachelor,70.2
+Female,10.4,86.8,8.0,Master or above,91.3
+Male,15.9,87.1,7.2,High School,87.0
+Male,17.2,88.0,7.8,Master or above,85.4
+Female,17.5,78.3,7.5,Master or above,84.2
+Female,7.1,100.0,5.8,High School,77.5
+Male,20.1,84.3,5.2,Master or above,85.2
+Male,10.2,63.4,6.1,Bachelor,59.5
+Female,18.8,72.0,7.7,Bachelor,85.9
+Female,14.9,64.6,7.8,Bachelor,71.4
+Female,6.7,82.2,5.4,Master or above,83.7
+Male,13.1,80.8,5.8,Bachelor,80.4
+Female,17.2,77.3,6.1,Bachelor,78.0
+Male,18.7,100.0,6.6,Master or above,89.3
+Female,14.2,87.5,5.4,Bachelor,70.3
+Female,24.2,89.3,5.3,Master or above,88.3
+Male,21.0,72.7,6.0,Master or above,94.4
+Male,13.5,72.0,7.1,High School,89.9
+Male,19.5,82.4,5.6,High School,87.8
+Male,26.6,83.7,6.9,Bachelor,96.0
+Male,26.8,63.4,8.3,Master or above,92.7
+Male,7.6,80.2,5.4,High School,63.8
+Male,9.4,82.1,6.8,Bachelor,89.4
+Female,23.9,79.8,8.2,High School,90.1
+Female,8.7,73.9,6.5,High School,83.5
+Male,7.1,76.6,6.3,Bachelor,80.8
+Female,12.1,80.2,8.4,High School,67.9
+Male,17.5,82.9,6.6,Master or above,83.9
+Male,14.4,88.0,8.3,High School,78.8
+Female,11.1,92.8,7.5,Master or above,84.2
+Male,11.0,79.1,6.6,High School,74.4
+Female,10.7,77.4,7.6,Master or above,98.5
+Male,9.7,86.4,7.4,Bachelor,72.9
+Female,28.7,88.1,8.2,High School,100.0
+Female,16.8,77.7,6.3,High School,84.1
+Male,20.3,89.9,7.0,High School,88.3
+Male,12.1,91.8,6.9,Bachelor,83.3
+Female,13.9,94.9,7.8,Master or above,82.4
+Male,10.7,99.8,5.8,Bachelor,82.1
+Male,0.0,73.3,8.2,Bachelor,69.4
+Female,6.7,82.1,7.6,Bachelor,77.3
+Male,4.1,82.1,5.4,Bachelor,72.6
+Male,1.5,81.0,8.4,Bachelor,78.4
+Female,7.8,75.5,9.7,Bachelor,81.1
+Male,22.9,67.1,8.2,Bachelor,90.4
+Male,14.7,82.9,8.7,Master or above,79.9
+Male,22.7,74.3,7.1,High School,83.6
+Male,17.5,82.9,5.0,High School,79.2
+Male,19.7,74.1,4.8,High School,81.9
+Female,9.6,71.0,7.3,Bachelor,72.4
+Male,18.1,84.3,6.3,High School,77.8
+Female,19.4,83.5,5.9,Master or above,81.9
+Male,11.5,87.8,6.9,Bachelor,71.0
+Female,18.4,100.0,7.7,Bachelor,91.4
+Female,18.4,84.8,5.3,Bachelor,76.6
+Female,11.7,86.9,6.5,High School,71.3
+Male,8.3,71.2,8.8,Master or above,74.6
+Female,7.9,69.1,5.7,High School,59.5
+Female,15.5,97.8,8.0,Bachelor,91.8
+Male,17.0,72.8,6.4,Master or above,88.9
+Male,10.2,71.6,7.7,Bachelor,73.4
+Female,15.2,81.6,8.3,Master or above,84.5
+Male,18.4,81.1,7.9,High School,88.6
+Female,18.7,73.0,8.1,Master or above,84.5
+Female,24.3,79.0,5.6,Bachelor,86.2
+Male,22.7,94.3,8.3,Bachelor,100.0
+Female,9.0,73.9,6.0,High School,75.7
+Male,25.1,68.1,7.3,High School,92.2
+Male,11.8,91.4,7.3,Bachelor,88.3
+Male,21.3,86.9,7.6,High School,77.7
+Female,15.4,75.8,7.4,Bachelor,91.1
+Male,12.5,66.2,6.0,Master or above,79.7
+Male,4.2,74.6,5.4,Master or above,75.4
+Female,14.0,81.5,8.0,High School,83.1
+Female,5.6,93.7,7.2,Master or above,78.7
+Female,20.8,71.6,8.4,High School,84.1
+Male,24.1,81.2,6.9,Bachelor,95.4
+Male,10.2,88.8,5.3,Master or above,77.5
+Female,16.8,58.2,8.2,High School,83.2
+Male,10.6,92.3,6.6,High School,68.1
+Male,11.2,70.2,7.4,High School,70.7
+Male,19.6,85.3,6.2,Bachelor,100.0
+Female,14.8,84.5,9.0,Master or above,83.6
+Female,25.4,92.8,5.9,High School,91.6
+Female,12.1,87.5,6.6,High School,72.8
+Male,21.0,58.2,7.1,Bachelor,86.3
+Male,15.6,74.2,5.7,High School,72.8
+Male,19.8,83.4,7.4,Bachelor,88.6
+Female,12.3,80.1,8.9,Master or above,88.6
+Female,14.7,86.8,6.4,Bachelor,79.3
+Female,14.3,89.9,7.5,Master or above,92.2
+Male,10.0,88.1,3.7,Bachelor,79.5
+Female,19.0,79.9,7.0,Master or above,95.7
+Male,18.9,63.5,6.6,High School,80.4
+Male,18.6,77.4,6.0,High School,100.0
+Female,24.2,86.2,8.3,Bachelor,100.0
+Female,23.7,71.1,6.6,High School,88.7
+Female,12.8,88.3,6.8,Master or above,79.1
+Male,17.2,91.1,6.5,Bachelor,86.9
+Male,11.3,83.3,4.7,Master or above,86.9
+Female,15.1,51.4,5.6,High School,81.1
+Female,11.4,69.2,8.2,Bachelor,86.7
+Male,24.7,100.0,4.5,Bachelor,99.6
+Female,17.2,76.5,6.1,High School,72.7
+Female,13.7,62.2,6.5,Bachelor,79.3
+Female,22.2,94.4,9.1,Bachelor,88.6
+Female,2.0,82.1,7.9,Master or above,63.7
+Female,2.9,93.0,6.3,Bachelor,73.3
+Male,19.8,84.8,8.6,High School,91.1
+Male,15.4,86.6,6.1,Bachelor,89.2
+Male,16.5,85.6,8.2,Bachelor,90.5
+Male,7.0,89.0,5.4,High School,74.2
+Male,14.9,100.0,8.3,Bachelor,83.5
+Female,27.0,91.7,6.5,High School,94.7
+Female,19.9,66.2,5.8,High School,71.1
+Male,16.0,86.5,6.7,Bachelor,73.3
+Female,12.4,93.4,7.3,High School,85.4
+Male,12.6,94.0,6.4,Bachelor,78.4
+Male,2.2,77.7,7.7,High School,71.6
+Female,16.5,93.6,6.3,Bachelor,93.7
+Male,20.1,91.3,7.7,High School,85.8
+Male,5.5,100.0,7.5,Master or above,83.8
+Female,11.0,74.5,6.9,High School,70.1
+Female,8.1,76.9,6.5,Bachelor,62.8
+Male,9.2,78.9,7.2,High School,74.4
+Male,15.3,77.1,7.7,High School,77.8
+Female,2.5,73.1,9.5,Bachelor,66.4
+Male,18.7,54.4,8.1,Master or above,96.0
+Female,19.5,77.7,8.2,Master or above,81.7
+Male,13.5,85.7,10.7,High School,83.6
+Male,0.1,77.1,7.6,High School,57.8
+Female,9.0,100.0,7.6,Bachelor,87.7
+Male,22.4,82.1,7.8,Bachelor,94.7
+Male,0.0,94.9,5.8,High School,67.7
+Male,12.9,84.6,6.5,Bachelor,75.4
+Female,7.9,90.3,6.4,Bachelor,72.3
+Female,19.8,84.8,7.8,Bachelor,96.2
+Female,10.9,95.7,6.8,High School,89.7
+Female,17.4,82.6,7.2,Bachelor,89.5
+Female,18.4,87.0,8.3,High School,81.6
+Male,26.0,85.7,8.0,Bachelor,100.0
+Male,13.8,79.1,6.8,High School,92.7
+Male,17.3,86.0,6.2,Bachelor,86.4
+Female,6.1,100.0,8.4,Bachelor,88.5
+Female,22.1,79.3,7.9,Bachelor,87.5
+Male,10.4,86.2,5.1,High School,73.4
+Female,11.6,94.6,6.6,High School,83.0
+Male,14.9,93.4,7.2,Bachelor,88.9
+Male,5.6,82.1,7.9,Bachelor,69.9
+Female,16.4,58.2,8.1,Master or above,77.7
+Female,20.8,87.2,7.3,High School,94.6
+Female,16.8,59.8,7.7,Master or above,90.1
+Female,5.5,96.7,7.1,High School,82.9
+Female,14.3,83.7,6.2,High School,89.8
+Male,19.5,92.0,6.7,High School,88.3
+Male,3.7,73.0,7.0,Bachelor,67.0
+Male,8.6,66.5,7.0,High School,77.7
+Male,20.3,84.6,4.7,High School,87.8
+Male,16.6,81.7,6.5,Bachelor,78.5
+Female,17.5,77.1,7.1,Bachelor,79.0
+Female,26.2,82.8,6.7,High School,95.5
+Male,17.8,100.0,6.7,High School,86.6
+Female,18.9,90.3,7.6,Bachelor,90.6
+Female,31.3,92.5,5.7,High School,100.0
+Male,13.7,90.4,5.0,High School,82.7
+Male,10.2,96.8,6.6,Bachelor,89.3
+Male,17.6,80.1,7.9,High School,72.6
+Male,17.6,61.5,9.0,Bachelor,84.3
+Female,11.8,80.1,7.9,High School,82.0
+Male,8.8,90.1,5.2,High School,63.8
+Male,28.9,72.3,6.7,High School,89.0
+Male,17.0,80.2,7.3,High School,77.7
+Male,10.6,75.1,7.2,High School,74.4
+Male,20.5,97.0,7.6,High School,100.0
+Female,14.3,89.5,5.9,Master or above,97.1
+Female,13.5,88.5,7.1,Master or above,80.7
+Female,18.4,88.2,7.5,High School,89.7
+Female,7.2,81.6,8.0,Bachelor,79.7
+Female,17.1,84.0,6.0,Bachelor,87.1
+Female,26.5,70.1,6.6,Master or above,97.0
+Male,17.8,60.1,3.8,High School,75.1
+Male,12.7,83.5,6.3,High School,87.4
+Male,12.0,85.2,6.4,High School,83.7
+Male,12.5,94.1,5.8,High School,72.6
+Male,13.5,97.7,7.2,High School,87.8
+Male,12.7,97.7,6.9,Master or above,92.1
+Female,20.5,72.0,4.3,Master or above,86.9
+Male,4.6,78.5,7.3,High School,75.4
+Female,20.2,86.8,5.9,Bachelor,89.9
+Female,12.7,100.0,7.6,High School,84.6
+Male,17.3,96.8,5.5,Bachelor,88.2
+Male,8.2,93.2,7.0,Bachelor,66.7
+Female,23.0,78.1,6.7,High School,87.4
+Female,22.5,73.2,7.4,Master or above,88.1
+Female,20.8,89.9,7.1,Master or above,86.9
+Female,5.9,71.0,6.7,Bachelor,78.9
+Female,20.0,79.6,5.2,Bachelor,88.7
+Male,17.4,80.9,5.2,Bachelor,83.0
+Male,5.4,97.9,6.3,High School,69.5
+Male,14.9,78.5,7.0,High School,81.3
+Male,17.2,57.6,6.3,Bachelor,84.7
+Male,18.3,87.0,7.8,High School,81.6
+Male,16.1,75.0,6.7,Master or above,84.5
+Female,16.7,82.4,5.8,Bachelor,88.9
+Female,23.8,81.1,6.7,Bachelor,80.9
+Male,22.4,79.3,7.3,High School,88.1
+Female,0.0,89.9,7.4,Master or above,69.0
+Female,13.1,66.7,9.3,High School,75.3
+Female,14.0,76.8,6.2,High School,73.9
+Male,4.5,88.8,6.9,High School,71.3
+Female,15.6,75.9,7.5,Bachelor,94.9
+Male,22.5,65.9,7.0,Master or above,87.8
+Female,8.5,88.7,6.4,High School,75.9
+Female,17.0,93.2,5.1,Master or above,99.6
+Female,9.5,81.6,6.4,High School,70.1
+Female,11.0,62.4,5.7,Bachelor,83.1
+Male,23.9,89.1,4.9,High School,88.9
+Female,11.7,65.4,6.0,Bachelor,84.9
+Female,17.8,85.1,5.7,Bachelor,89.9
+Male,3.8,73.1,7.7,Bachelor,71.8
+Male,26.2,70.4,7.7,High School,90.6
+Female,18.6,77.6,5.9,Master or above,83.0
+Male,13.9,80.2,6.7,Master or above,83.8
+Male,18.5,75.6,4.8,Bachelor,87.8
+Female,6.5,87.9,6.4,Bachelor,74.6
+Male,22.1,77.5,7.5,Bachelor,89.0
+Male,13.1,91.8,8.0,High School,80.9
+Male,13.8,84.8,6.1,Master or above,89.5
+Female,12.1,75.0,8.3,High School,84.4
+Female,11.5,73.3,5.2,Bachelor,70.8
+Female,19.2,65.5,5.5,High School,74.7
+Male,16.5,84.9,7.9,High School,86.5
+Male,18.9,78.5,9.0,Bachelor,97.6
+Female,14.9,58.3,7.6,Bachelor,85.2
+Female,18.1,76.6,7.0,Master or above,80.0
+Male,12.5,73.0,4.4,Master or above,75.0
+Male,28.4,97.8,4.6,High School,90.0
+Male,5.6,65.0,7.2,High School,64.6
+Female,22.6,67.6,6.6,High School,94.3
+Male,23.2,93.1,5.7,Bachelor,84.8
+Female,9.9,95.6,7.1,Bachelor,71.7
+Male,28.4,74.6,7.1,Master or above,93.6
+Female,21.0,75.7,8.1,Bachelor,91.7
+Female,20.8,88.2,7.2,High School,92.5
+Female,15.2,58.7,8.5,Bachelor,82.0
+Male,13.7,63.4,7.0,Bachelor,84.5
+Male,13.7,79.2,6.9,Bachelor,70.6
+Female,17.3,97.5,8.3,High School,95.5
+Male,23.4,77.6,5.8,High School,85.0
+Female,16.1,83.0,10.4,Bachelor,90.8
+Female,9.5,93.3,7.5,High School,70.1
+Female,19.9,100.0,7.5,Bachelor,94.2
+Male,20.5,76.2,7.6,High School,87.4
+Female,18.9,81.8,9.3,Bachelor,96.2
+Male,19.5,100.0,8.0,Bachelor,84.9
+Female,13.4,66.8,5.1,Master or above,77.3
+Female,9.4,92.3,8.7,High School,71.9
+Female,9.8,71.8,6.6,High School,74.7
+Male,5.2,83.0,7.1,High School,74.8
+Female,16.4,79.6,5.5,Bachelor,89.9
+Male,14.5,72.4,7.6,High School,75.2
+Male,12.4,72.2,6.2,Bachelor,82.6
+Female,0.0,84.8,7.1,High School,73.0
+Male,7.5,92.0,6.7,High School,64.4
+Male,21.7,80.7,9.3,Bachelor,95.7
+Female,11.0,82.7,9.4,Bachelor,86.5
+Female,17.2,87.7,7.1,Master or above,87.9
+Female,6.7,72.3,7.1,Bachelor,64.8
+Male,23.6,89.4,6.6,Bachelor,99.9
+Female,14.1,90.2,8.3,Bachelor,78.9
+Male,16.7,100.0,6.6,Bachelor,88.2
+Male,29.0,78.2,6.5,High School,94.0
+Male,24.1,77.4,8.2,Bachelor,98.2
+Female,13.2,89.7,6.4,Bachelor,78.8
+Male,11.4,90.2,7.0,High School,74.5
+Female,13.0,76.6,5.1,Bachelor,77.7
+Female,18.1,78.0,7.8,Bachelor,93.1
+Female,14.4,87.4,9.3,Bachelor,99.4
+Female,12.6,73.7,7.9,High School,68.1
+Female,23.8,77.9,8.8,Bachelor,95.5
+Female,14.3,82.9,6.0,Master or above,76.9
+Female,28.8,92.0,7.3,High School,100.0
+Female,15.5,76.0,5.9,High School,72.3
+Male,25.7,63.6,6.7,High School,83.2
+Female,17.1,62.8,7.9,High School,75.8
+Male,20.8,69.4,7.1,Master or above,88.4
+Male,10.7,68.9,5.3,Bachelor,74.9
+Male,9.9,80.5,5.4,High School,75.0
+Male,17.8,70.1,5.3,High School,78.0
+Male,20.9,75.0,7.6,Master or above,83.2
+Male,15.2,74.3,9.5,High School,84.7
+Male,7.3,77.6,8.6,Bachelor,75.1
+Male,6.8,95.2,4.7,High School,78.3
+Female,6.4,88.6,8.7,High School,69.9
+Female,4.4,82.2,8.1,Bachelor,63.8
+Male,15.7,77.4,5.1,High School,77.1
+Female,21.8,77.7,6.6,Bachelor,97.1
+Male,14.9,85.3,8.3,High School,83.7
+Female,1.4,87.8,7.7,Bachelor,69.8
+Female,13.9,72.9,5.4,Bachelor,72.4
+Male,14.0,82.4,7.7,Bachelor,94.1
+Male,27.6,61.7,4.4,High School,79.2
+Male,6.3,84.1,6.7,Bachelor,69.7
+Female,12.7,89.6,8.4,Master or above,89.8
+Male,25.2,79.2,7.0,High School,79.9
+Male,17.7,100.0,6.4,High School,94.7
